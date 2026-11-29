@@ -592,7 +592,7 @@ pydantic-core==2.50.5
     # via
     #   cohere
     #   pydantic
-pydantic-evals==1.107.11
+pydantic-evals==2.54.0
     # via pydantic-ai-slim
 pydantic-graph==1.107.11
     # via pydantic-ai-slim
