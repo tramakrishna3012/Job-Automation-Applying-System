@@ -23,7 +23,7 @@ RUN npm run build
 # ==========================================
 # Stage 2: Build the FastAPI Backend with Requesty & WeasyPrint
 # ==========================================
-FROM mcr.microsoft.com/playwright/python:v1.42.0-jammy
+FROM mcr.microsoft.com/playwright/python:v1.65.2-jammy
 
 # Set work directory
 WORKDIR /app
