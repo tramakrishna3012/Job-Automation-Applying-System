@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml -o requirements.txt --universal --python-version 3.10
 ag-ui-protocol==1.0.0
     # via pydantic-ai-slim
-aiofile==3.8.8 ; python_full_version < '3.11'
+aiofile==3.9.0 ; python_full_version < '3.11'
     # via py-key-value-aio
 aiofile==3.12.3 ; python_full_version >= '3.11'
     # via py-key-value-aio
@@ -53,11 +53,11 @@ attrs==26.1.0
     #   jsonschema
     #   jsonschema-path
     #   referencing
-authlib==1.9.10
+authlib==1.9.11
     # via fastmcp-slim
 backports-tarfile==1.2.0 ; python_full_version < '3.12'
     # via jaraco-context
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via job-automation-applying-system (pyproject.toml)
 beartype==0.23.1
     # via py-key-value-aio
@@ -65,9 +65,9 @@ beautifulsoup4==4.15.0
     # via
     #   markdownify
     #   python-jobspy
-boto3==1.44.13
+boto3==1.44.18
     # via pydantic-ai-slim
-botocore==1.44.13
+botocore==1.44.18
     # via
     #   boto3
     #   s3transfer
@@ -79,7 +79,7 @@ cachetools==7.3.4 ; python_full_version < '3.11'
     # via py-key-value-aio
 cachetools==8.0.3 ; python_full_version >= '3.11'
     # via py-key-value-aio
-caio==0.9.25 ; python_full_version < '3.11'
+caio==0.12.10 ; python_full_version < '3.11'
     # via aiofile
 caio==0.12.10 ; python_full_version >= '3.11'
     # via aiofile
@@ -182,13 +182,13 @@ frozenlist==1.8.0
     #   aiosignal
 fsspec==2026.9.0
     # via huggingface-hub
-genai-prices==0.0.73
+genai-prices==0.1.13
     # via pydantic-ai-slim
-google-api-core==2.44.0
+google-api-core==2.45.0
     # via google-api-python-client
 google-api-python-client==2.202.0
     # via job-automation-applying-system (pyproject.toml)
-google-auth==2.63.1
+google-auth==2.63.2
     # via
     #   google-api-core
     #   google-api-python-client
@@ -223,14 +223,14 @@ griffelib==2.4.1 ; python_full_version >= '3.11'
     #   pydantic-ai-slim
 groq==1.7.0
     # via pydantic-ai-slim
-grpcio==1.85.4
+grpcio==1.86.0
     # via xai-sdk
 h11==0.16.0
     # via
     #   httpcore
     #   httpcore2
     #   uvicorn
-hf-xet==1.4.3 ; platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
+hf-xet==1.8.0 ; platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
     # via
     #   huggingface-hub
     #   pydantic-ai-slim
@@ -354,7 +354,7 @@ langchain-protocol==0.0.22
     # via
     #   langchain-core
     #   langgraph-sdk
-langgraph==1.2.24
+langgraph==1.2.25
     # via job-automation-applying-system (pyproject.toml)
 langgraph-checkpoint==4.3.2
     # via
@@ -388,7 +388,7 @@ mcp==1.30.0
     # via fastmcp-slim
 mdurl==0.1.2
     # via markdown-it-py
-mistralai==3.9.0
+mistralai==3.11.0
     # via pydantic-ai-slim
 more-itertools==11.1.0 ; python_full_version < '3.11'
     # via
@@ -406,7 +406,7 @@ multidict==7.2.1 ; python_full_version >= '3.11'
     # via
     #   aiohttp
     #   yarl
-nexus-rpc==1.4.0 ; python_full_version < '3.11'
+nexus-rpc==1.6.0 ; python_full_version < '3.11'
     # via temporalio
 nexus-rpc==1.5.0 ; python_full_version >= '3.11'
     # via temporalio
@@ -418,7 +418,7 @@ numpy==2.5.5 ; python_full_version >= '3.12'
     # via pandas
 oauthlib==4.0.1
     # via requests-oauthlib
-openai==3.60.0
+openai==3.62.2
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   pydantic-ai-slim
@@ -426,7 +426,7 @@ openapi-pydantic==0.6.0
     # via fastmcp-slim
 openpyxl==3.1.5
     # via job-automation-applying-system (pyproject.toml)
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via
     #   fastapi
     #   fastmcp-slim
@@ -444,9 +444,9 @@ opentelemetry-exporter-http-transport==0.66b2
     # via opentelemetry-exporter-otlp-proto-http
 opentelemetry-exporter-otlp-common==0.66b2
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-common==1.45.3
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-http==1.45.2
+opentelemetry-exporter-otlp-proto-http==1.45.3
     # via logfire-sdk
 opentelemetry-instrumentation==0.66b2
     # via
@@ -454,11 +454,11 @@ opentelemetry-instrumentation==0.66b2
     #   opentelemetry-instrumentation-httpx
 opentelemetry-instrumentation-httpx==0.66b2
     # via logfire-sdk
-opentelemetry-proto==1.45.2
+opentelemetry-proto==1.45.3
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.45.3
     # via
     #   logfire-sdk
     #   opentelemetry-exporter-otlp-common
@@ -501,7 +501,7 @@ pathable==0.6.0
     # via jsonschema-path
 pdfminer-six==20260107
     # via pdfplumber
-pdfplumber==0.11.10 ; python_full_version < '3.11'
+pdfplumber==0.11.11 ; python_full_version < '3.11'
     # via job-automation-applying-system (pyproject.toml)
 pdfplumber==0.11.11 ; python_full_version >= '3.11'
     # via job-automation-applying-system (pyproject.toml)
@@ -519,7 +519,7 @@ platformdirs==4.12.4 ; python_full_version < '3.11'
     # via fastmcp-slim
 platformdirs==4.14.9 ; python_full_version >= '3.11'
     # via fastmcp-slim
-playwright==1.65.2
+playwright==1.65.3
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   playwright-stealth
@@ -544,7 +544,7 @@ protobuf==7.36.2
     #   xai-sdk
 psycopg2-binary==2.9.13
     # via job-automation-applying-system (pyproject.toml)
-py-key-value-aio==0.4.6
+py-key-value-aio==0.5.0
     # via fastmcp-slim
 pyasn1==0.6.5
     # via pyasn1-modules
@@ -755,7 +755,7 @@ temporalio==1.35.0 ; python_full_version < '3.11'
     # via pydantic-ai-slim
 temporalio==1.37.0 ; python_full_version >= '3.11'
     # via pydantic-ai-slim
-tenacity==9.1.4
+tenacity==9.2.1
     # via
     #   google-genai
     #   langchain-core
@@ -780,7 +780,7 @@ truststore==0.10.5 ; sys_platform != 'emscripten'
     # via
     #   httpcore2
     #   httpx2
-typer==0.25.1
+typer==0.29.1
     # via huggingface-hub
 types-protobuf==7.35.1.20261122
     # via temporalio
