@@ -4,7 +4,7 @@ ag-ui-protocol==1.0.0
     # via pydantic-ai-slim
 aiofile==3.8.8 ; python_full_version < '3.11'
     # via py-key-value-aio
-aiofile==3.12.3 ; python_full_version >= '3.11'
+aiofile==3.14.0 ; python_full_version >= '3.11'
     # via py-key-value-aio
 aiohappyeyeballs==2.7.1
     # via aiohttp
@@ -42,7 +42,7 @@ anyio==4.16.0
     #   watchfiles
 apscheduler==3.11.3
     # via job-automation-applying-system (pyproject.toml)
-argcomplete==3.8.0
+argcomplete==3.9.1
     # via pydantic-ai-slim
 async-timeout==5.0.1 ; python_full_version < '3.11'
     # via aiohttp
@@ -53,11 +53,11 @@ attrs==26.1.0
     #   jsonschema
     #   jsonschema-path
     #   referencing
-authlib==1.9.10
+authlib==1.9.12
     # via fastmcp-slim
 backports-tarfile==1.2.0 ; python_full_version < '3.12'
     # via jaraco-context
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via job-automation-applying-system (pyproject.toml)
 beartype==0.23.1
     # via py-key-value-aio
@@ -65,9 +65,9 @@ beautifulsoup4==4.15.0
     # via
     #   markdownify
     #   python-jobspy
-boto3==1.44.13
+boto3==1.45.2
     # via pydantic-ai-slim
-botocore==1.44.13
+botocore==1.45.2
     # via
     #   boto3
     #   s3transfer
@@ -77,7 +77,7 @@ brotlicffi==1.2.1.0 ; platform_python_implementation != 'CPython'
     # via fonttools
 cachetools==7.3.4 ; python_full_version < '3.11'
     # via py-key-value-aio
-cachetools==8.0.3 ; python_full_version >= '3.11'
+cachetools==8.0.5 ; python_full_version >= '3.11'
     # via py-key-value-aio
 caio==0.9.25 ; python_full_version < '3.11'
     # via aiofile
@@ -107,7 +107,7 @@ click==8.5.1
     #   huggingface-hub
     #   typer
     #   uvicorn
-cohere==7.3.2 ; sys_platform != 'emscripten'
+cohere==7.4.0 ; sys_platform != 'emscripten'
     # via pydantic-ai-slim
 colorama==0.4.6 ; sys_platform == 'win32'
     # via tqdm
@@ -121,11 +121,11 @@ cryptography==50.0.2
     #   secretstorage
 cssselect2==0.10.1
     # via weasyprint
-curl-cffi==0.17.0
+curl-cffi==0.17.1
     # via python-jobspy
 cyclopts==4.25.3 ; python_full_version < '3.11'
     # via fastmcp-slim
-cyclopts==5.5.3 ; python_full_version >= '3.11'
+cyclopts==5.7.6 ; python_full_version >= '3.11'
     # via fastmcp-slim
 distro==1.9.0
     # via
@@ -156,11 +156,11 @@ executing==2.3.0
     # via logfire-sdk
 fastapi==0.162.5 ; python_full_version < '3.11'
     # via job-automation-applying-system (pyproject.toml)
-fastapi==0.165.0 ; python_full_version >= '3.11'
+fastapi==0.168.1 ; python_full_version >= '3.11'
     # via job-automation-applying-system (pyproject.toml)
 fastavro==1.12.2 ; python_full_version < '3.11' and sys_platform != 'emscripten'
     # via cohere
-fastavro==1.13.1 ; python_full_version >= '3.11' and sys_platform != 'emscripten'
+fastavro==1.14.0 ; python_full_version >= '3.11' and sys_platform != 'emscripten'
     # via cohere
 fastmcp==3.4.11
     # via pydantic-ai-slim
@@ -170,7 +170,7 @@ fastmcp-slim==3.4.11
     #   pydantic-ai-slim
 filelock==4.1.0 ; python_full_version < '3.11'
     # via huggingface-hub
-filelock==4.3.2 ; python_full_version >= '3.11'
+filelock==4.6.1 ; python_full_version >= '3.11'
     # via huggingface-hub
 fonttools==4.65.0 ; python_full_version < '3.11'
     # via weasyprint
@@ -182,13 +182,13 @@ frozenlist==1.8.0
     #   aiosignal
 fsspec==2026.9.0
     # via huggingface-hub
-genai-prices==0.0.73
+genai-prices==0.4.0
     # via pydantic-ai-slim
-google-api-core==2.44.0
+google-api-core==2.46.2
     # via google-api-python-client
-google-api-python-client==2.202.0
+google-api-python-client==2.204.1
     # via job-automation-applying-system (pyproject.toml)
-google-auth==2.63.1
+google-auth==2.63.7
     # via
     #   google-api-core
     #   google-api-python-client
@@ -200,11 +200,11 @@ google-auth-httplib2==0.4.4
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   google-api-python-client
-google-auth-oauthlib==1.5.0
+google-auth-oauthlib==1.6.0
     # via job-automation-applying-system (pyproject.toml)
 google-genai==2.33.0 ; python_full_version < '3.11'
     # via pydantic-ai-slim
-google-genai==3.6.1 ; python_full_version >= '3.11'
+google-genai==3.11.1 ; python_full_version >= '3.11'
     # via pydantic-ai-slim
 googleapis-common-protos==1.76.0
     # via
@@ -223,14 +223,14 @@ griffelib==2.4.1 ; python_full_version >= '3.11'
     #   pydantic-ai-slim
 groq==1.7.0
     # via pydantic-ai-slim
-grpcio==1.85.4
+grpcio==1.86.1
     # via xai-sdk
 h11==0.16.0
     # via
     #   httpcore
     #   httpcore2
     #   uvicorn
-hf-xet==1.4.3 ; platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
+hf-xet==1.8.2 ; platform_machine == 'AMD64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
     # via
     #   huggingface-hub
     #   pydantic-ai-slim
@@ -238,7 +238,7 @@ httpcore==1.0.9
     # via httpx
 httpcore2==2.14.0 ; python_full_version < '3.11' and sys_platform != 'emscripten'
     # via httpx2
-httpcore2==2.16.2 ; python_full_version >= '3.11' and sys_platform != 'emscripten'
+httpcore2==2.18.1 ; python_full_version >= '3.11' and sys_platform != 'emscripten'
     # via httpx2
 httplib2==0.32.1
     # via
@@ -265,7 +265,7 @@ httpx2==2.14.0 ; python_full_version < '3.11'
     #   langsmith
     #   mistralai
     #   openai
-httpx2==2.16.2 ; python_full_version >= '3.11'
+httpx2==2.18.1 ; python_full_version >= '3.11'
     # via
     #   genai-prices
     #   google-genai
@@ -278,7 +278,7 @@ huggingface-hub==1.18.0
     # via
     #   pydantic-ai-slim
     #   tokenizers
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   email-validator
@@ -304,7 +304,7 @@ jiter==0.18.0 ; python_full_version < '3.11'
     # via
     #   anthropic
     #   openai
-jiter==0.19.0 ; python_full_version >= '3.11'
+jiter==0.20.1 ; python_full_version >= '3.11'
     # via
     #   anthropic
     #   openai
@@ -322,7 +322,7 @@ joserfc==1.8.0 ; python_full_version >= '3.11'
     #   fastmcp-slim
 jsonpatch==1.46 ; python_full_version < '3.11'
     # via langchain-core
-jsonpatch==1.48 ; python_full_version >= '3.11'
+jsonpatch==1.49 ; python_full_version >= '3.11'
     # via langchain-core
 jsonpath-python==1.1.6
     # via mistralai
@@ -344,7 +344,7 @@ langchain-core==1.7.7 ; python_full_version < '3.11'
     #   langgraph-checkpoint
     #   langgraph-prebuilt
     #   langgraph-sdk
-langchain-core==1.8.5 ; python_full_version >= '3.11'
+langchain-core==1.9.5 ; python_full_version >= '3.11'
     # via
     #   langgraph
     #   langgraph-checkpoint
@@ -354,33 +354,33 @@ langchain-protocol==0.0.22
     # via
     #   langchain-core
     #   langgraph-sdk
-langgraph==1.2.24
+langgraph==1.3.4
     # via job-automation-applying-system (pyproject.toml)
-langgraph-checkpoint==4.3.2
+langgraph-checkpoint==4.4.1
     # via
     #   langgraph
     #   langgraph-prebuilt
 langgraph-prebuilt==1.1.3
     # via langgraph
-langgraph-sdk==0.4.14
+langgraph-sdk==0.4.17
     # via langgraph
 langsmith==0.14.17 ; python_full_version < '3.11'
     # via langchain-core
-langsmith==0.16.2 ; python_full_version >= '3.11'
+langsmith==0.17.0 ; python_full_version >= '3.11'
     # via langchain-core
 lazy-importer==0.1.0 ; python_full_version == '3.11.*'
     # via importlib-metadata
-logfire==6.0.1
+logfire==6.2.0
     # via pydantic-ai-slim
-logfire-api==6.0.1
+logfire-api==6.2.0
     # via
     #   pydantic-evals
     #   pydantic-graph
-logfire-cli==0.1.21
+logfire-cli==0.1.22
     # via logfire
-logfire-sdk==6.0.1
+logfire-sdk==6.2.0
     # via logfire
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
     # via rich
 markdownify==1.2.4
     # via python-jobspy
@@ -388,7 +388,7 @@ mcp==1.30.0
     # via fastmcp-slim
 mdurl==0.1.2
     # via markdown-it-py
-mistralai==3.9.0
+mistralai==3.12.0
     # via pydantic-ai-slim
 more-itertools==11.1.0 ; python_full_version < '3.11'
     # via
@@ -402,23 +402,23 @@ multidict==7.1.0 ; python_full_version < '3.11'
     # via
     #   aiohttp
     #   yarl
-multidict==7.2.1 ; python_full_version >= '3.11'
+multidict==7.3.0 ; python_full_version >= '3.11'
     # via
     #   aiohttp
     #   yarl
 nexus-rpc==1.4.0 ; python_full_version < '3.11'
     # via temporalio
-nexus-rpc==1.5.0 ; python_full_version >= '3.11'
+nexus-rpc==1.6.0 ; python_full_version >= '3.11'
     # via temporalio
 numpy==2.2.6 ; python_full_version < '3.11'
     # via pandas
-numpy==2.4.6 ; python_full_version == '3.11.*'
+numpy==2.5.5 ; python_full_version == '3.11.*'
     # via pandas
 numpy==2.5.5 ; python_full_version >= '3.12'
     # via pandas
 oauthlib==4.0.1
     # via requests-oauthlib
-openai==3.60.0
+openai==3.72.0
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   pydantic-ai-slim
@@ -426,7 +426,7 @@ openapi-pydantic==0.6.0
     # via fastmcp-slim
 openpyxl==3.1.5
     # via job-automation-applying-system (pyproject.toml)
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via
     #   fastapi
     #   fastmcp-slim
@@ -440,38 +440,38 @@ opentelemetry-api==1.45.2
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
     #   pydantic-ai-slim
-opentelemetry-exporter-http-transport==0.66b2
+opentelemetry-exporter-http-transport==0.67b1
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-common==0.66b2
+opentelemetry-exporter-otlp-common==0.67b1
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-common==1.46.1
     # via opentelemetry-exporter-otlp-proto-http
-opentelemetry-exporter-otlp-proto-http==1.45.2
+opentelemetry-exporter-otlp-proto-http==1.46.1
     # via logfire-sdk
-opentelemetry-instrumentation==0.66b2
+opentelemetry-instrumentation==0.67b1
     # via
     #   logfire-sdk
     #   opentelemetry-instrumentation-httpx
-opentelemetry-instrumentation-httpx==0.66b2
+opentelemetry-instrumentation-httpx==0.67b1
     # via logfire-sdk
-opentelemetry-proto==1.45.2
+opentelemetry-proto==1.46.1
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-http
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.46.1
     # via
     #   logfire-sdk
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-http
     #   xai-sdk
-opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions==0.67b1
     # via
     #   logfire-sdk
     #   mistralai
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-httpx
     #   opentelemetry-sdk
-opentelemetry-util-http==0.66b2
+opentelemetry-util-http==0.67b1
     # via opentelemetry-instrumentation-httpx
 orjson==3.13.0
     # via
@@ -493,7 +493,7 @@ pandas==2.3.3 ; python_full_version < '3.11'
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   python-jobspy
-pandas==3.1.1 ; python_full_version >= '3.11'
+pandas==3.1.2 ; python_full_version >= '3.11'
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   python-jobspy
@@ -517,9 +517,9 @@ pillow==13.0.0 ; python_full_version >= '3.11'
     #   weasyprint
 platformdirs==4.12.4 ; python_full_version < '3.11'
     # via fastmcp-slim
-platformdirs==4.14.9 ; python_full_version >= '3.11'
+platformdirs==4.15.1 ; python_full_version >= '3.11'
     # via fastmcp-slim
-playwright==1.65.2
+playwright==1.66.0
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   playwright-stealth
@@ -533,7 +533,7 @@ propcache==0.5.4
     #   yarl
 proto-plus==1.29.0
     # via google-api-core
-protobuf==7.36.2
+protobuf==7.37.0
     # via
     #   google-api-core
     #   googleapis-common-protos
@@ -544,7 +544,7 @@ protobuf==7.36.2
     #   xai-sdk
 psycopg2-binary==2.9.13
     # via job-automation-applying-system (pyproject.toml)
-py-key-value-aio==0.4.6
+py-key-value-aio==0.5.0
     # via fastmcp-slim
 pyasn1==0.6.5
     # via pyasn1-modules
@@ -602,7 +602,7 @@ pydantic-settings==2.15.0 ; python_full_version < '3.11'
     # via
     #   fastmcp-slim
     #   mcp
-pydantic-settings==2.16.3 ; python_full_version >= '3.11'
+pydantic-settings==2.16.4 ; python_full_version >= '3.11'
     # via
     #   fastmcp-slim
     #   mcp
@@ -618,7 +618,7 @@ pyjwt==2.15.1
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   mcp
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via httplib2
 pypdfium2==5.15.2
     # via pdfplumber
@@ -626,7 +626,7 @@ pyperclip==1.11.0
     # via
     #   fastmcp-slim
     #   pydantic-ai-slim
-pyphen==0.18.1
+pyphen==0.19.0
     # via weasyprint
 python-dateutil==2.9.0.post0
     # via
@@ -657,7 +657,7 @@ pywin32==312 ; sys_platform == 'win32'
     # via mcp
 pywin32-ctypes==0.2.3 ; sys_platform == 'win32'
     # via keyring
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   fastmcp-slim
     #   huggingface-hub
@@ -672,7 +672,7 @@ referencing==0.37.0
     #   jsonschema-specifications
 regex==2026.9.29 ; python_full_version < '3.11'
     # via tiktoken
-regex==2026.11.25 ; python_full_version >= '3.11'
+regex==2026.12.10 ; python_full_version >= '3.11'
     # via tiktoken
 requests==2.34.2
     # via
@@ -714,7 +714,7 @@ rpds-py==2026.9.1 ; python_full_version >= '3.11'
     # via
     #   jsonschema
     #   referencing
-s3transfer==0.19.3
+s3transfer==0.19.4
     # via boto3
 secretstorage==3.5.0 ; sys_platform == 'linux'
     # via keyring
@@ -731,7 +731,7 @@ sniffio==1.3.1
     #   openai
 soupsieve==2.10 ; python_full_version < '3.11.5'
     # via beautifulsoup4
-soupsieve==4.1.3 ; python_full_version >= '3.11.5'
+soupsieve==4.1.5 ; python_full_version >= '3.11.5'
     # via beautifulsoup4
 sse-starlette==3.5.1 ; python_full_version < '3.11'
     # via mcp
@@ -753,9 +753,9 @@ starlette==1.10.0 ; python_full_version >= '3.11'
     #   sse-starlette
 temporalio==1.35.0 ; python_full_version < '3.11'
     # via pydantic-ai-slim
-temporalio==1.37.0 ; python_full_version >= '3.11'
+temporalio==1.38.0 ; python_full_version >= '3.11'
     # via pydantic-ai-slim
-tenacity==9.1.4
+tenacity==9.2.1
     # via
     #   google-genai
     #   langchain-core
@@ -774,13 +774,13 @@ tomli==2.5.0 ; python_full_version < '3.11'
     # via
     #   cyclopts
     #   logfire-sdk
-tqdm==4.70.1
+tqdm==4.70.2
     # via huggingface-hub
 truststore==0.10.5 ; sys_platform != 'emscripten'
     # via
     #   httpcore2
     #   httpx2
-typer==0.25.1
+typer==0.29.4
     # via huggingface-hub
 types-protobuf==7.35.1.20261122
     # via temporalio
@@ -844,11 +844,11 @@ tzlocal==5.4.5
     # via apscheduler
 uncalled-for==0.5.0 ; python_full_version < '3.11'
     # via fastmcp-slim
-uncalled-for==0.6.3 ; python_full_version >= '3.11'
+uncalled-for==0.7.0 ; python_full_version >= '3.11'
     # via fastmcp-slim
 uritemplate==4.2.0
     # via google-api-python-client
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   botocore
     #   requests
@@ -862,14 +862,14 @@ uvicorn==0.54.0 ; python_full_version < '3.11'
     #   job-automation-applying-system (pyproject.toml)
     #   fastmcp-slim
     #   mcp
-uvicorn==0.55.0 ; python_full_version >= '3.11'
+uvicorn==0.58.0 ; python_full_version >= '3.11'
     # via
     #   job-automation-applying-system (pyproject.toml)
     #   fastmcp-slim
     #   mcp
 watchfiles==1.3.0
     # via fastmcp-slim
-wcwidth==0.9.5
+wcwidth==0.9.6
     # via prompt-toolkit
 weasyprint==70.0
     # via job-automation-applying-system (pyproject.toml)
@@ -908,5 +908,5 @@ zipp==4.1.2 ; python_full_version < '3.12'
     # via importlib-metadata
 zopfli==0.4.3
     # via fonttools
-zstandard==0.25.0
+zstandard==0.26.0
     # via langsmith
